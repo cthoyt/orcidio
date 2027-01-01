@@ -13,7 +13,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     Annotation( dcterms:creator orcid:0000-0003-4423-4370 )
     Annotation( dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> )
     Annotation( rdfs:seeAlso <https://github.com/cthoyt/orcidio> )
-    Annotation( owl:versionInfo "2025-11-13" )
+    Annotation( owl:versionInfo "2027-01-01" )
     AnnotationAssertion( rdfs:label obo:NCBITaxon_9606 "Homo sapiens" )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q123250317 )
@@ -131,6 +131,15 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q123250319 )
         dcterms:description orcid:0000-0001-5275-8866 "Researcher ORCID=0000-0001-5275-8866"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q20746119 )
+        rdfs:label orcid:0000-0001-5297-4163 "Fabian Neuhaus"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0001-5297-4163 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q20746119 )
+        dcterms:description orcid:0000-0001-5297-4163 "researcher"
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q123250320 )
@@ -634,7 +643,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0001-7476-6306 )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q87814353 )
-        dcterms:description orcid:0000-0001-7476-6306 "researcher"
+        dcterms:description orcid:0000-0001-7476-6306 "biomedical researcher"
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q114556470 )
@@ -904,7 +913,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0001-8815-0078 )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q63240627 )
-        dcterms:description orcid:0000-0001-8815-0078 "researcher"
+        dcterms:description orcid:0000-0001-8815-0078 "American biologist and data scientist"
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q20746117 )
@@ -1511,7 +1520,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q28859986 )
-        rdfs:label orcid:0000-0002-0851-6883 "Jennifer C. Girón"
+        rdfs:label orcid:0000-0002-0851-6883 "Jennifer C. Girón Duque"
     )
     ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-0851-6883 )
     AnnotationAssertion(
@@ -1992,6 +2001,15 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
         dcterms:description orcid:0000-0002-2658-1136 "Researcher ORCID=0000-0002-2658-1136"
     )
     AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q20746113 )
+        rdfs:label orcid:0000-0002-2676-8689 "Werner Ceusters"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-2676-8689 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q20746113 )
+        dcterms:description orcid:0000-0002-2676-8689 "researcher"
+    )
+    AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q123250358 )
         rdfs:label orcid:0000-0002-2738-824X "Jingzhang Feng"
     )
@@ -2439,7 +2457,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q123250366 )
-        rdfs:label orcid:0000-0002-4455-3112 "Michelle  Zelnick"
+        rdfs:label orcid:0000-0002-4455-3112 "Michelle Zelnick"
     )
     ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-4455-3112 )
     AnnotationAssertion(
@@ -2876,7 +2894,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-6441-8006 )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q58171316 )
-        dcterms:description orcid:0000-0002-6441-8006 "researcher, ORCID id # 0000-0002-6441-8006"
+        dcterms:description orcid:0000-0002-6441-8006 "DR Congo bioinformatician (1969-2021)"
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q110616111 )
@@ -3186,7 +3204,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q123250382 )
-        rdfs:label orcid:0000-0002-7556-2097 "Misa  Yasumiishi"
+        rdfs:label orcid:0000-0002-7556-2097 "Misa Yasumiishi"
     )
     ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-7556-2097 )
     AnnotationAssertion(
@@ -3497,7 +3515,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-9074-3507 )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q61770112 )
-        dcterms:description orcid:0000-0002-9074-3507 "researcher ORCID ID = 0000-0002-9074-3507"
+        dcterms:description orcid:0000-0002-9074-3507 "researcher (ORCID 0000-0002-9074-3507)"
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q29645259 )
@@ -4392,7 +4410,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q92769550 )
-        rdfs:label orcid:0000-0003-3475-564X "Hasan Bas"
+        rdfs:label orcid:0000-0003-3475-564X "Hasan Baş"
     )
     ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0003-3475-564X )
     AnnotationAssertion(
@@ -4742,6 +4760,42 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
         dcterms:description orcid:0000-0001-6677-8489 "Researcher ORCID=0000-0001-6677-8489"
     )
     AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q5111731 )
+        rdfs:label orcid:0000-0001-6966-0814 "Christoph Steinbeck"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0001-6966-0814 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q5111731 )
+        dcterms:description orcid:0000-0001-6966-0814 "German chemist"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q55816037 )
+        rdfs:label orcid:0000-0001-6980-8372 "Shawn T. Brown"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0001-6980-8372 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q55816037 )
+        dcterms:description orcid:0000-0001-6980-8372 "American high performance computing and biomedical informatics researcher"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q88757286 )
+        rdfs:label orcid:0000-0001-7010-3812 "Leonid Chepelev"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0001-7010-3812 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q88757286 )
+        dcterms:description orcid:0000-0001-7010-3812 "researcher"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q89391600 )
+        rdfs:label orcid:0000-0002-1118-1738 "John Beverley"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-1118-1738 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q89391600 )
+        dcterms:description orcid:0000-0002-1118-1738 "researcher"
+    )
+    AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q120766436 )
         rdfs:label orcid:0000-0002-1296-2528 "Tim Alamenciak"
     )
@@ -4749,6 +4803,24 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q120766436 )
         dcterms:description orcid:0000-0002-1296-2528 "postdoctoral fellow"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q47158432 )
+        rdfs:label orcid:0000-0002-2238-5429 "Jiang Bian"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-2238-5429 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q47158432 )
+        dcterms:description orcid:0000-0002-2238-5429 "researcher (ORCID 0000-0002-2238-5429)"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q111526786 )
+        rdfs:label orcid:0000-0002-4437-7016 "Michael M Wagner"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-4437-7016 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q111526786 )
+        dcterms:description orcid:0000-0002-4437-7016 "researcher"
     )
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q28194918 )
@@ -4760,6 +4832,33 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
         dcterms:description orcid:0000-0002-5959-6190 "chemist working at the NCBI"
     )
     AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q43370916 )
+        rdfs:label orcid:0000-0002-8011-0300 "Mark Davies"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-8011-0300 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q43370916 )
+        dcterms:description orcid:0000-0002-8011-0300 "UK bioinformatician"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q60193450 )
+        rdfs:label orcid:0000-0002-8287-7193 "Elizabeth Skidmore"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-8287-7193 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q60193450 )
+        dcterms:description orcid:0000-0002-8287-7193 "Occupational Therapy researcher"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q117066033 )
+        rdfs:label orcid:0000-0002-8391-7353 "Jobst Landgrebe"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0002-8391-7353 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q117066033 )
+        dcterms:description orcid:0000-0002-8391-7353 "scientist"
+    )
+    AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q106806285 )
         rdfs:label orcid:0000-0003-1307-2508 "Amelia L. Hoyt"
     )
@@ -4767,6 +4866,33 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     AnnotationAssertion(
         Annotation( dcterms:source wikidata:Q106806285 )
         dcterms:description orcid:0000-0003-1307-2508 "American biologist"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q809101 )
+        rdfs:label orcid:0000-0003-1384-116X "Barry Smith"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0003-1384-116X )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q809101 )
+        dcterms:description orcid:0000-0003-1384-116X "British ontologist (1952-)"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q43370281 )
+        rdfs:label orcid:0000-0003-3136-1338 "Nico Adams"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0003-3136-1338 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q43370281 )
+        dcterms:description orcid:0000-0003-3136-1338 "researcher"
+    )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q59769688 )
+        rdfs:label orcid:0000-0003-4585-0888 "Hansi Zhang"
+    )
+    ClassAssertion( obo:NCBITaxon_9606 orcid:0000-0003-4585-0888 )
+    AnnotationAssertion(
+        Annotation( dcterms:source wikidata:Q59769688 )
+        dcterms:description orcid:0000-0003-4585-0888 "researcher ORCID ID = 0000-0003-4585-0888"
     )
     Declaration( Class( obo:NCBITaxon_9606 ) )
     Declaration( NamedIndividual( orcid:0000-0001-5029-1158 ) )
@@ -4782,6 +4908,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     Declaration( NamedIndividual( orcid:0000-0001-5256-8683 ) )
     Declaration( NamedIndividual( orcid:0000-0001-5272-7613 ) )
     Declaration( NamedIndividual( orcid:0000-0001-5275-8866 ) )
+    Declaration( NamedIndividual( orcid:0000-0001-5297-4163 ) )
     Declaration( NamedIndividual( orcid:0000-0001-5298-0168 ) )
     Declaration( NamedIndividual( orcid:0000-0001-5356-4174 ) )
     Declaration( NamedIndividual( orcid:0000-0001-5361-6739 ) )
@@ -4989,6 +5116,7 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     Declaration( NamedIndividual( orcid:0000-0002-2627-0696 ) )
     Declaration( NamedIndividual( orcid:0000-0002-2650-2426 ) )
     Declaration( NamedIndividual( orcid:0000-0002-2658-1136 ) )
+    Declaration( NamedIndividual( orcid:0000-0002-2676-8689 ) )
     Declaration( NamedIndividual( orcid:0000-0002-2738-824X ) )
     Declaration( NamedIndividual( orcid:0000-0002-2796-282X ) )
     Declaration( NamedIndividual( orcid:0000-0002-2825-0621 ) )
@@ -5295,7 +5423,19 @@ Ontology( <https://w3id.org/orcidio/orcidio.owl>
     Declaration( NamedIndividual( orcid:0009-0006-7251-3026 ) )
     Declaration( NamedIndividual( orcid:0009-0009-9147-3105 ) )
     Declaration( NamedIndividual( orcid:0000-0001-6677-8489 ) )
+    Declaration( NamedIndividual( orcid:0000-0001-6966-0814 ) )
+    Declaration( NamedIndividual( orcid:0000-0001-6980-8372 ) )
+    Declaration( NamedIndividual( orcid:0000-0001-7010-3812 ) )
+    Declaration( NamedIndividual( orcid:0000-0002-1118-1738 ) )
     Declaration( NamedIndividual( orcid:0000-0002-1296-2528 ) )
+    Declaration( NamedIndividual( orcid:0000-0002-2238-5429 ) )
+    Declaration( NamedIndividual( orcid:0000-0002-4437-7016 ) )
     Declaration( NamedIndividual( orcid:0000-0002-5959-6190 ) )
+    Declaration( NamedIndividual( orcid:0000-0002-8011-0300 ) )
+    Declaration( NamedIndividual( orcid:0000-0002-8287-7193 ) )
+    Declaration( NamedIndividual( orcid:0000-0002-8391-7353 ) )
     Declaration( NamedIndividual( orcid:0000-0003-1307-2508 ) )
+    Declaration( NamedIndividual( orcid:0000-0003-1384-116X ) )
+    Declaration( NamedIndividual( orcid:0000-0003-3136-1338 ) )
+    Declaration( NamedIndividual( orcid:0000-0003-4585-0888 ) )
 )

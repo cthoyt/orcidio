@@ -15,7 +15,7 @@
         <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
         <dcterms:title>ORCID in OWL</dcterms:title>
         <rdfs:seeAlso rdf:resource="https://github.com/cthoyt/orcidio"/>
-        <owl:versionInfo>2025-11-13</owl:versionInfo>
+        <owl:versionInfo>2027-01-01</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -373,6 +373,28 @@
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
         <owl:annotatedTarget>Anoosha Sehar</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q123250319"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0001-5297-4163 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0001-5297-4163">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>researcher</dcterms:description>
+        <rdfs:label>Fabian Neuhaus</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-5297-4163"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q20746119"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-5297-4163"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Fabian Neuhaus</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q20746119"/>
     </owl:Axiom>
     
 
@@ -1156,14 +1178,14 @@
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-6677-8489"/>
-        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>Researcher ORCID=0000-0001-6677-8489</owl:annotatedTarget>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Aleix Puig-Barbé</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q123250332"/>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-6677-8489"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
-        <owl:annotatedTarget>Aleix Puig-Barbé</owl:annotatedTarget>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>Researcher ORCID=0000-0001-6677-8489</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q123250332"/>
     </owl:Axiom>
     
@@ -1178,14 +1200,14 @@
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-6682-1504"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
-        <owl:annotatedTarget>Robert Guralnick</owl:annotatedTarget>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q55829951"/>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-6682-1504"/>
-        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Robert Guralnick</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q55829951"/>
     </owl:Axiom>
     
@@ -1367,6 +1389,50 @@
     
 
 
+    <!-- https://orcid.org/0000-0001-6966-0814 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0001-6966-0814">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>German chemist</dcterms:description>
+        <rdfs:label>Christoph Steinbeck</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-6966-0814"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>German chemist</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q5111731"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-6966-0814"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Christoph Steinbeck</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q5111731"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0001-6980-8372 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0001-6980-8372">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>American high performance computing and biomedical informatics researcher</dcterms:description>
+        <rdfs:label>Shawn T. Brown</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-6980-8372"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>American high performance computing and biomedical informatics researcher</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q55816037"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-6980-8372"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Shawn T. Brown</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q55816037"/>
+    </owl:Axiom>
+    
+
+
     <!-- https://orcid.org/0000-0001-6996-0040 -->
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0001-6996-0040">
@@ -1385,6 +1451,28 @@
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
         <owl:annotatedTarget>Austin Meier</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q116041404"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0001-7010-3812 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0001-7010-3812">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>researcher</dcterms:description>
+        <rdfs:label>Leonid Chepelev</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-7010-3812"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q88757286"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-7010-3812"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Leonid Chepelev</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q88757286"/>
     </owl:Axiom>
     
 
@@ -1591,13 +1679,13 @@
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0001-7476-6306">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
-        <dcterms:description>researcher</dcterms:description>
+        <dcterms:description>biomedical researcher</dcterms:description>
         <rdfs:label>David P Hill</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-7476-6306"/>
         <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <owl:annotatedTarget>biomedical researcher</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q87814353"/>
     </owl:Axiom>
     <owl:Axiom>
@@ -2251,13 +2339,13 @@
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0001-8815-0078">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
-        <dcterms:description>researcher</dcterms:description>
+        <dcterms:description>American biologist and data scientist</dcterms:description>
         <rdfs:label>Ramona L Walls</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0001-8815-0078"/>
         <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <owl:annotatedTarget>American biologist and data scientist</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q63240627"/>
     </owl:Axiom>
     <owl:Axiom>
@@ -3748,7 +3836,7 @@
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-0851-6883">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
         <dcterms:description>Colombian entomologist</dcterms:description>
-        <rdfs:label>Jennifer C. Girón</rdfs:label>
+        <rdfs:label>Jennifer C. Girón Duque</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-0851-6883"/>
@@ -3759,7 +3847,7 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-0851-6883"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
-        <owl:annotatedTarget>Jennifer C. Girón</owl:annotatedTarget>
+        <owl:annotatedTarget>Jennifer C. Girón Duque</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q28859986"/>
     </owl:Axiom>
     
@@ -4025,6 +4113,28 @@
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
         <owl:annotatedTarget>Stephen D Van Hooser</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q41786843"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0002-1118-1738 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-1118-1738">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>researcher</dcterms:description>
+        <rdfs:label>John Beverley</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q89391600"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-1118-1738"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>John Beverley</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q89391600"/>
     </owl:Axiom>
     
 
@@ -4645,6 +4755,28 @@
     
 
 
+    <!-- https://orcid.org/0000-0002-2238-5429 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-2238-5429">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>researcher (ORCID 0000-0002-2238-5429)</dcterms:description>
+        <rdfs:label>Jiang Bian</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-2238-5429"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher (ORCID 0000-0002-2238-5429)</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q47158432"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-2238-5429"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Jiang Bian</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q47158432"/>
+    </owl:Axiom>
+    
+
+
     <!-- https://orcid.org/0000-0002-2244-7917 -->
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-2244-7917">
@@ -4942,6 +5074,28 @@
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
         <owl:annotatedTarget>Irene Pérez-Díez</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q123250357"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0002-2676-8689 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-2676-8689">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>researcher</dcterms:description>
+        <rdfs:label>Werner Ceusters</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-2676-8689"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q20746113"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-2676-8689"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Werner Ceusters</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q20746113"/>
     </owl:Axiom>
     
 
@@ -6039,12 +6193,34 @@
     
 
 
+    <!-- https://orcid.org/0000-0002-4437-7016 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-4437-7016">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>researcher</dcterms:description>
+        <rdfs:label>Michael M Wagner</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-4437-7016"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q111526786"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-4437-7016"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Michael M Wagner</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q111526786"/>
+    </owl:Axiom>
+    
+
+
     <!-- https://orcid.org/0000-0002-4455-3112 -->
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-4455-3112">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
         <dcterms:description>Researcher ORCID=0000-0002-4455-3112</dcterms:description>
-        <rdfs:label>Michelle  Zelnick</rdfs:label>
+        <rdfs:label>Michelle Zelnick</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-4455-3112"/>
@@ -6055,7 +6231,7 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-4455-3112"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
-        <owl:annotatedTarget>Michelle  Zelnick</owl:annotatedTarget>
+        <owl:annotatedTarget>Michelle Zelnick</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q123250366"/>
     </owl:Axiom>
     
@@ -7121,13 +7297,13 @@
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-6441-8006">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
-        <dcterms:description>researcher, ORCID id # 0000-0002-6441-8006</dcterms:description>
+        <dcterms:description>DR Congo bioinformatician (1969-2021)</dcterms:description>
         <rdfs:label>Gaston K Mazandu</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-6441-8006"/>
         <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>researcher, ORCID id # 0000-0002-6441-8006</owl:annotatedTarget>
+        <owl:annotatedTarget>DR Congo bioinformatician (1969-2021)</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q58171316"/>
     </owl:Axiom>
     <owl:Axiom>
@@ -7892,7 +8068,7 @@
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-7556-2097">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
         <dcterms:description>Researcher ORCID=0000-0002-7556-2097</dcterms:description>
-        <rdfs:label>Misa  Yasumiishi</rdfs:label>
+        <rdfs:label>Misa Yasumiishi</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-7556-2097"/>
@@ -7903,7 +8079,7 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-7556-2097"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
-        <owl:annotatedTarget>Misa  Yasumiishi</owl:annotatedTarget>
+        <owl:annotatedTarget>Misa Yasumiishi</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q123250382"/>
     </owl:Axiom>
     
@@ -8103,6 +8279,28 @@
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
         <owl:annotatedTarget>Philip B. Mitchell</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q37393406"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0002-8011-0300 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-8011-0300">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>UK bioinformatician</dcterms:description>
+        <rdfs:label>Mark Davies</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-8011-0300"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>UK bioinformatician</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q43370916"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-8011-0300"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Mark Davies</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q43370916"/>
     </owl:Axiom>
     
 
@@ -8323,6 +8521,50 @@
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
         <owl:annotatedTarget>Tze Hann Ng</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q88292279"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0002-8287-7193 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-8287-7193">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>Occupational Therapy researcher</dcterms:description>
+        <rdfs:label>Elizabeth Skidmore</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-8287-7193"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>Occupational Therapy researcher</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q60193450"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-8287-7193"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Elizabeth Skidmore</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q60193450"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0002-8391-7353 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-8391-7353">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>scientist</dcterms:description>
+        <rdfs:label>Jobst Landgrebe</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-8391-7353"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>scientist</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q117066033"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-8391-7353"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Jobst Landgrebe</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q117066033"/>
     </owl:Axiom>
     
 
@@ -8639,13 +8881,13 @@
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0002-9074-3507">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
-        <dcterms:description>researcher ORCID ID = 0000-0002-9074-3507</dcterms:description>
+        <dcterms:description>researcher (ORCID 0000-0002-9074-3507)</dcterms:description>
         <rdfs:label>Paul D Thomas</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0002-9074-3507"/>
         <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>researcher ORCID ID = 0000-0002-9074-3507</owl:annotatedTarget>
+        <owl:annotatedTarget>researcher (ORCID 0000-0002-9074-3507)</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q61770112"/>
     </owl:Axiom>
     <owl:Axiom>
@@ -9757,6 +9999,28 @@
     
 
 
+    <!-- https://orcid.org/0000-0003-1384-116X -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0003-1384-116X">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>British ontologist (1952-)</dcterms:description>
+        <rdfs:label>Barry Smith</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-1384-116X"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>British ontologist (1952-)</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q809101"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-1384-116X"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Barry Smith</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q809101"/>
+    </owl:Axiom>
+    
+
+
     <!-- https://orcid.org/0000-0003-1587-3667 -->
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0003-1587-3667">
@@ -10615,6 +10879,28 @@
     
 
 
+    <!-- https://orcid.org/0000-0003-3136-1338 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0003-3136-1338">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>researcher</dcterms:description>
+        <rdfs:label>Nico Adams</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-3136-1338"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q43370281"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-3136-1338"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Nico Adams</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q43370281"/>
+    </owl:Axiom>
+    
+
+
     <!-- https://orcid.org/0000-0003-3138-4118 -->
 
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0003-3138-4118">
@@ -10800,14 +11086,14 @@
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-3411-9598"/>
-        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>researcher (ORCID 0000-0003-3411-9598)</owl:annotatedTarget>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Júlia Pázmándi</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q90627966"/>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-3411-9598"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
-        <owl:annotatedTarget>Júlia Pázmándi</owl:annotatedTarget>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher (ORCID 0000-0003-3411-9598)</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q90627966"/>
     </owl:Axiom>
     
@@ -10862,7 +11148,7 @@
     <owl:NamedIndividual rdf:about="https://orcid.org/0000-0003-3475-564X">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
         <dcterms:description>Turkish researcher</dcterms:description>
-        <rdfs:label>Hasan Bas</rdfs:label>
+        <rdfs:label>Hasan Baş</rdfs:label>
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-3475-564X"/>
@@ -10873,7 +11159,7 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-3475-564X"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
-        <owl:annotatedTarget>Hasan Bas</owl:annotatedTarget>
+        <owl:annotatedTarget>Hasan Baş</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q92769550"/>
     </owl:Axiom>
     
@@ -11086,14 +11372,14 @@
     </owl:NamedIndividual>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-4062-6158"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
-        <owl:annotatedTarget>Birgit H M Meldal</owl:annotatedTarget>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q46168094"/>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-4062-6158"/>
-        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
-        <owl:annotatedTarget>researcher</owl:annotatedTarget>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Birgit H M Meldal</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q46168094"/>
     </owl:Axiom>
     
@@ -11359,6 +11645,28 @@
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
         <owl:annotatedTarget>Vassilis Virvilis</owl:annotatedTarget>
         <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q96172261"/>
+    </owl:Axiom>
+    
+
+
+    <!-- https://orcid.org/0000-0003-4585-0888 -->
+
+    <owl:NamedIndividual rdf:about="https://orcid.org/0000-0003-4585-0888">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+        <dcterms:description>researcher ORCID ID = 0000-0003-4585-0888</dcterms:description>
+        <rdfs:label>Hansi Zhang</rdfs:label>
+    </owl:NamedIndividual>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-4585-0888"/>
+        <owl:annotatedProperty rdf:resource="http://purl.org/dc/terms/description"/>
+        <owl:annotatedTarget>researcher ORCID ID = 0000-0003-4585-0888</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q59769688"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://orcid.org/0000-0003-4585-0888"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+        <owl:annotatedTarget>Hansi Zhang</owl:annotatedTarget>
+        <dcterms:source rdf:resource="http://www.wikidata.org/entity/Q59769688"/>
     </owl:Axiom>
     
 
