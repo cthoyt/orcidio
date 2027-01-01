@@ -1,7 +1,9 @@
+#!/usr/bin/env -S uv run --script
+
 # /// script
 # requires-python = ">=3.14"
 # dependencies = [
-#     "bioontologies",
+#     "robot-obo-tool",
 #     "click",
 #     "funowl",
 #     "rdflib",
@@ -16,12 +18,12 @@ import itertools as itt
 import json
 import logging
 import time
+from collections.abc import Iterable
 from pathlib import Path
-from typing import Iterable
-from bioontologies import robot
 
 import click
 import requests
+import robot_obo_tool
 from funowl import (
     Annotation,
     AnnotationAssertion,
@@ -54,7 +56,7 @@ OBO_SPARQL = """\
     WHERE {
       wd:Q4117183 ^wdt:P361/wdt:P767 ?contributor .
       ?contributor wdt:P496 ?orcid .
-      SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
     }
     ORDER BY ?orcid
 """.rstrip()
@@ -64,7 +66,7 @@ CUSTOM_SPARQL_FMT = """\
     WHERE {
         VALUES ?orcid { %s }
         ?contributor wdt:P496 ?orcid .
-        SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+        SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
     }
     ORDER BY ?orcid
 """.rstrip()
@@ -83,7 +85,9 @@ def get_records() -> Iterable[WikidataRecord]:
     custom_orcids = {line.strip() for line in ORCIDS_PATH.read_text().splitlines()}
     custom_sparql = format_custom_sparql(custom_orcids)
 
-    return itt.chain(get_wikidata_records(OBO_SPARQL), get_wikidata_records(custom_sparql))
+    return itt.chain(
+        get_wikidata_records(OBO_SPARQL), get_wikidata_records(custom_sparql)
+    )
 
 
 def get_wikidata_records(sparql: str) -> list[WikidataRecord]:
@@ -109,7 +113,7 @@ def get_wikidata_records(sparql: str) -> list[WikidataRecord]:
 
 
 @click.command()
-def main():
+def main()-> None:
     """Query the Wikidata SPARQL endpoint and return JSON."""
     today = datetime.date.today().strftime("%Y-%m-%d")
 
@@ -120,7 +124,9 @@ def main():
         (
             Annotation(DCTERMS.title, "ORCID in OWL"),
             Annotation(DCTERMS.creator, charlie_iri),
-            Annotation(DCTERMS.license, "https://creativecommons.org/publicdomain/zero/1.0/"),
+            Annotation(
+                DCTERMS.license, "https://creativecommons.org/publicdomain/zero/1.0/"
+            ),
             Annotation(RDFS.seeAlso, "https://github.com/cthoyt/orcidio"),
             Annotation(OWL.versionInfo, today),
         )
@@ -170,7 +176,7 @@ def main():
     click.echo(f"writing to {OFN_PATH}")
     OFN_PATH.write_text(f"{doc}\n")
 
-    robot.convert(OFN_PATH, OWL_PATH)
+    robot_obo_tool.convert(OFN_PATH, OWL_PATH)
 
 
 if __name__ == "__main__":

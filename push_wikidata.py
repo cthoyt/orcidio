@@ -1,3 +1,14 @@
+#!/usr/bin/env -S uv run --script
+
+# /// script
+# requires-python = ">=3.14"
+# dependencies = [
+#     "pandas>=3.1.2",
+#     "quickstatements-client>=0.1.2",
+#     "tqdm>=4.70.2",
+# ]
+# ///
+
 import re
 from pathlib import Path
 
@@ -12,8 +23,10 @@ HERE = Path(__file__).parent.resolve()
 MISSING_ORCID_PATH = HERE.joinpath("wikidata_missing_orcids.tsv")
 
 
-def main():
-    df = pd.read_csv(MISSING_ORCID_PATH, sep="\t", header=None, names=["orcid", "places"])
+def main() -> None:
+    df = pd.read_csv(
+        MISSING_ORCID_PATH, sep="\t", header=None, names=["orcid", "places"]
+    )
     orcids = sorted({orcid for orcid in df["orcid"] if ORCID_RE.fullmatch(orcid)})
     with logging_redirect_tqdm():
         lines = [line for orcid in tqdm(orcids) for line in iter_orcid_lines(orcid)]

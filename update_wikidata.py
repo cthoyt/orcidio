@@ -1,11 +1,27 @@
+#!/usr/bin/env -S uv run --script
+
+# /// script
+# requires-python = ">=3.14"
+# dependencies = [
+#     "bioontologies>=0.9.0",
+#     "bioregistry>=0.16.4",
+#     "click>=8.5.1",
+#     "pandas>=3.1.2",
+#     "quickstatements-client>=0.1.2",
+#     "tabulate>=0.10.0",
+#     "tqdm>=4.70.2",
+# ]
+# ///
+
 """Update Wikidata."""
 
 import json
 import webbrowser
 from collections import Counter, defaultdict
+from collections.abc import Iterable
 from pathlib import Path
 from textwrap import shorten
-from typing import Any, Iterable
+from typing import Any
 
 import bioontologies
 import bioregistry
@@ -36,13 +52,13 @@ SKIP = {
 WD_URI_PREFIX = "http://www.wikidata.org/entity/"
 
 
-def secho(*args, **kwargs) -> None:
+def secho(*args: Any, **kwargs: Any) -> None:
     tqdm.write(click.style(*args, **kwargs))
 
 
 @click.command()
 @click.option("--dry", is_flag=True)
-def main(dry: bool):
+def main(dry: bool) -> None:
     lines: list[EntityLine] = []
     wd_missing_orcids = defaultdict(list)
     resources = [
@@ -59,7 +75,7 @@ def main(dry: bool):
         it.set_postfix(prefix=resource.prefix)
         try:
             local_missing, local_lines = get_lines(resource.prefix)
-        except Exception as e:
+        except Exception as e:  # noqa:BLE001
             secho(f"{resource.prefix.upper()} failed with {type(e)}: {e}")
             continue
         else:
@@ -87,7 +103,9 @@ def main(dry: bool):
 
 def get_existing_orcid_annotation_sparql(ontology_qid: str):
     """Get a SPARQL query that looks for ORCID identifiers that are already annotated to an ontology."""
-    return f"SELECT DISTINCT ?orcid WHERE {{ wd:{ontology_qid} wdt:P767/wdt:P496 ?orcid }}"
+    return (
+        f"SELECT DISTINCT ?orcid WHERE {{ wd:{ontology_qid} wdt:P767/wdt:P496 ?orcid }}"
+    )
 
 
 def get_lines(prefix: str) -> tuple[set[str], list[EntityLine]]:
@@ -128,7 +146,9 @@ def get_lines(prefix: str) -> tuple[set[str], list[EntityLine]]:
     secho(f"[{pp}] getting existing ORCiD annotations")
     orcids_annotated: set[str] = {
         record["orcid"]
-        for record in get_wikidata_records(get_existing_orcid_annotation_sparql(ontology_qid))
+        for record in get_wikidata_records(
+            get_existing_orcid_annotation_sparql(ontology_qid)
+        )
     }
     orcids_unannotated = set(orcid_counter) - orcids_annotated
     if not orcids_unannotated:
@@ -188,7 +208,8 @@ def get_prefix_to_qid() -> dict[str, str]:
         return json.loads(PREFIXES_PATH.read_text())
     records = get_wikidata_records(PREFIXES_SPARQL)
     prefix_to_qid = {
-        record["prefix"]: record["ontology"].removeprefix(WD_URI_PREFIX) for record in records
+        record["prefix"]: record["ontology"].removeprefix(WD_URI_PREFIX)
+        for record in records
     }
     PREFIXES_PATH.write_text(json.dumps(prefix_to_qid, indent=2, sort_keys=True))
     return prefix_to_qid
@@ -201,7 +222,9 @@ def count_obograph_orcids(graph_document, *, uri_prefix: str) -> Counter[str]:
             if not node["id"].startswith(uri_prefix):
                 continue
             rv.extend(
-                orcid.upper() for orcid_raw in iter_orcids(node) if (orcid := orcid_raw.strip())
+                orcid.upper()
+                for orcid_raw in iter_orcids(node)
+                if (orcid := orcid_raw.strip())
             )
     return Counter(rv)
 
