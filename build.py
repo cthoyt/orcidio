@@ -8,6 +8,7 @@
 #     "funowl",
 #     "rdflib",
 #     "requests",
+#     "wikidata-client",
 # ]
 # ///
 
@@ -17,13 +18,13 @@ import datetime
 import itertools as itt
 import json
 import logging
-import time
 from collections.abc import Iterable
+from typing import Any, Iterable, Mapping
 from pathlib import Path
 
 import click
-import requests
 import robot_obo_tool
+import wikidata_client
 from funowl import (
     Annotation,
     AnnotationAssertion,
@@ -45,8 +46,6 @@ ORCID = Namespace("https://orcid.org/")
 URI = "https://w3id.org/orcidio/orcidio.owl"
 OBO = Namespace("http://purl.obolibrary.org/obo/")
 WIKIDATA = Namespace("http://www.wikidata.org/entity/")
-
-PARENT = "http://purl.obolibrary.org/obo/NCBITaxon_9606"
 
 RENAMES = json.loads(HERE.joinpath("renames.json").read_text())
 
@@ -77,43 +76,18 @@ def format_custom_sparql(orcids: Iterable[str]) -> str:
     return CUSTOM_SPARQL_FMT % " ".join(f'"{orcid}"' for orcid in orcids)
 
 
-WikidataRecord = dict[str, any]
-
-
-def get_records() -> Iterable[WikidataRecord]:
+def get_records() -> Iterable[Mapping[str, Any]]:
     """Get records from the OBO-centric ORCIDs and custom ORCID list."""
     custom_orcids = {line.strip() for line in ORCIDS_PATH.read_text().splitlines()}
     custom_sparql = format_custom_sparql(custom_orcids)
 
     return itt.chain(
-        get_wikidata_records(OBO_SPARQL), get_wikidata_records(custom_sparql)
+        wikidata_client.query(OBO_SPARQL), wikidata_client.query(custom_sparql)
     )
-
-
-def get_wikidata_records(sparql: str) -> list[WikidataRecord]:
-    """Query the Wikidata SPARQL endpoint and unpack the records."""
-    start_time = time.time()
-    logger.info("running sparql:\n%s", sparql)
-    res = requests.get(
-        "https://query.wikidata.org/sparql",
-        params={"query": sparql, "format": "json"},
-        headers={
-            "User-Agent": "wikidata-orcid-ontology/1.0",
-            "Accept": "application/sparql-results+json",
-        },
-    )
-    res.raise_for_status()
-    rv = [
-        {key: value["value"] for key, value in record.items()}
-        for record in res.json()["results"]["bindings"]
-    ]
-    elapsed = time.time() - start_time
-    logger.info(f"retrieved {len(rv):,} records in {elapsed:.2f} seconds")
-    return rv
 
 
 @click.command()
-def main()-> None:
+def main() -> None:
     """Query the Wikidata SPARQL endpoint and return JSON."""
     today = datetime.date.today().strftime("%Y-%m-%d")
 
@@ -141,7 +115,7 @@ def main()-> None:
         orcid = ORCID[orcid_luid]
         name = RENAMES.get(orcid_luid) or record["contributorLabel"]
         description = record.get("contributorDescription")
-        wikidata = record["contributor"]
+        wikidata = WIKIDATA[record["contributor"]]
 
         ontology.declarations(NamedIndividual(orcid))
         ontology.annotations.extend(

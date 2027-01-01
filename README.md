@@ -40,7 +40,7 @@ in the OBO Academy.
 After installing [`robot`](https://robot.obolibrary.org), you can run the following:
 
 ```console
-$ uv run build.py
+uv run build.py
 ```
 
 This is run automatically once per week via GitHub

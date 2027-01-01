@@ -10,6 +10,7 @@
 #     "quickstatements-client>=0.1.2",
 #     "tabulate>=0.10.0",
 #     "tqdm>=4.70.2",
+#     "wikidata-client",
 # ]
 # ///
 
@@ -27,6 +28,7 @@ import bioontologies
 import bioregistry
 import click
 import pandas as pd
+import wikidata_client
 from quickstatements_client import (
     DateQualifier,
     EntityLine,
@@ -36,7 +38,7 @@ from quickstatements_client import (
 from tabulate import tabulate
 from tqdm import tqdm
 
-from build import format_custom_sparql, get_wikidata_records
+from build import format_custom_sparql
 
 HERE = Path(__file__).parent.resolve()
 PREFIXES_PATH = HERE.joinpath("prefixes.json")
@@ -146,7 +148,7 @@ def get_lines(prefix: str) -> tuple[set[str], list[EntityLine]]:
     secho(f"[{pp}] getting existing ORCiD annotations")
     orcids_annotated: set[str] = {
         record["orcid"]
-        for record in get_wikidata_records(
+        for record in wikidata_client.query(
             get_existing_orcid_annotation_sparql(ontology_qid)
         )
     }
@@ -159,7 +161,7 @@ def get_lines(prefix: str) -> tuple[set[str], list[EntityLine]]:
         return orcids_unannotated, []
 
     secho(f"[{pp}] getting wikidata records for {len(orcids_unannotated)} ORCiDs")
-    records = get_wikidata_records(format_custom_sparql(orcids_unannotated))
+    records = wikidata_client.query(format_custom_sparql(orcids_unannotated))
     if not records:
         secho(
             f"[{pp}] All {len(orcids_unannotated)} unannotated contributors do not have associated Wikidata records",
@@ -206,7 +208,7 @@ PREFIXES_SPARQL = """\
 def get_prefix_to_qid() -> dict[str, str]:
     if PREFIXES_PATH.is_file():
         return json.loads(PREFIXES_PATH.read_text())
-    records = get_wikidata_records(PREFIXES_SPARQL)
+    records = wikidata_client.query(PREFIXES_SPARQL)
     prefix_to_qid = {
         record["prefix"]: record["ontology"].removeprefix(WD_URI_PREFIX)
         for record in records
